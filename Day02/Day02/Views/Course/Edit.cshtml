@@ -1,0 +1,23 @@
+﻿
+@model CourseDeptViewModel
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+
+
+<h2>Edit Course</h2>
+
+<form asp-action="Edit" method="post">
+    @Html.AntiForgeryToken()
+    <partial name="_CoursePartial" />
+
+    <button type="submit" class="btn btn-success mt-3">Save</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+

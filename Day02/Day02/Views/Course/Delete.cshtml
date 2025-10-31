@@ -1,0 +1,27 @@
+﻿@model CourseDeptViewModel
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<h2>Delete Course</h2>
+
+<div class="alert alert-warning">
+    <strong>Warning:</strong> This will permanently delete the course.
+</div>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <h4 class="card-title">@Model.Name</h4>
+        <p><strong>Degree:</strong> @Model.Degree</p>
+        <p><strong>Min Degree:</strong> @Model.MinDegree</p>
+        <p><strong>Department:</strong> @Model.DepartmentName</p>
+    </div>
+</div>
+
+<form asp-action="Delete" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Yes, Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+

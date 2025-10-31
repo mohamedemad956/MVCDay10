@@ -1,0 +1,15 @@
+﻿@model StudDeptViewModel
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+<form method="post" asp-controller="Student" asp-action="SaveEdit" asp-route-id="@Model.Id" >
+    <input asp-for="Id" type="hidden" class="form-control"/>
+    @Html.AntiForgeryToken()
+    <partial name="_StudentPartial" />
+    <input type="submit" value="Save" class="btn-success mt-3 pt-3"/>
+
+</form>
+<a asp-controller="Student" asp-action="ShowAll" >Back</a>
+

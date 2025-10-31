@@ -1,0 +1,21 @@
+﻿@model Day02.ViewModels.TeacherViewModel
+
+@{
+    ViewData["Title"] = "Delete Teacher";
+}
+
+<h2>Delete Teacher</h2>
+
+<h4>Are you sure you want to delete this teacher?</h4>
+
+<div class="card mt-3 p-3">
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Department:</strong> @Model.DepartmentName</p>
+    <p><strong>Course:</strong> @Model.CourseName</p>
+</div>
+
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger mt-3">Delete</button>
+    <a asp-action="Index" class="btn btn-secondary mt-3">Cancel</a>
+</form>

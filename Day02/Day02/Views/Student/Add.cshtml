@@ -1,0 +1,20 @@
+﻿@model StudDeptViewModel
+@{
+    ViewData["Title"] = "Add";
+}
+
+<h1>Add</h1>
+<form method="post" asp-action="SaveAdd" asp-controller="Student">
+    <input asp-for="Id" type="hidden" class="form-control"/>
+    @Html.AntiForgeryToken()
+    <partial name="_StudentPartial" />
+    <input type="submit" value="Create" class="btn btn-primary mt-3 mb-3" />
+</form>
+<a asp-action="ShowAll" asp-controller="Student">Back To List</a>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
+
+

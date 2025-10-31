@@ -1,0 +1,26 @@
+﻿@model CourseDeptViewModel
+<div>
+    <label asp-for="Name"></label>
+    <input asp-for="Name" class="form-control" />
+    <span asp-validation-for="Name" class="text-danger"></span>
+</div>
+
+<div>
+    <label asp-for="Degree"></label>
+    <input asp-for="Degree" class="form-control" />
+    <span asp-validation-for="Degree" class="text-danger"></span>
+</div>
+
+<div>
+    <label asp-for="MinDegree"></label>
+    <input asp-for="MinDegree" class="form-control" />
+    <span asp-validation-for="MinDegree" class="text-danger"></span>
+</div>
+
+<div>
+    <label asp-for="DepartmentId"></label>
+    <select asp-for="DepartmentId" asp-items="Model.DeptList" class="form-control">
+        <option value="">-- Select Department --</option>
+    </select>
+    <span asp-validation-for="DepartmentId" class="text-danger"></span>
+</div>

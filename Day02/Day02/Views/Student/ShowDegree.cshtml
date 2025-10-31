@@ -1,0 +1,32 @@
+﻿@model StudentCourseDegreeViewModel
+@{
+    ViewData["Title"] = "Student Course Degree";
+}
+<h2>Student Course Degree</h2>
+
+
+<div class="container mt-4" >
+    <h2 class="text-center mb-4">Student Course Degree</h2>
+
+    <table class="table table-bordered text-center w-50 mx-auto shadow">
+        <thead class="table-dark">
+            <tr>
+                <th>Student Name</th>
+                <th>Course Name</th>
+                <th>Degree</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>@Model.StudentName</td>
+                <td>@Model.CourseName</td>
+                <td style="color:@Model.DegreeColor; font-weight:bold;">
+                    @Model.Degree
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+
+

@@ -1,0 +1,25 @@
+﻿
+@model DepartmentDetailsViewModel
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h2 class="mb-3">Edit Department</h2>
+
+<form asp-action="SaveEdit" asp-controller="Department" asp-route-id="@Model.Id" method="post" class="border p-4 rounded shadow-sm">
+    @Html.AntiForgeryToken()   
+    <partial name="_DepartmentPartial" />
+
+    <input type="hidden" asp-for="Id" />
+
+    <button type="submit" class="btn btn-primary">Save Changes</button>
+    <a asp-action="Index" class="btn btn-secondary ms-2">Cancel</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+

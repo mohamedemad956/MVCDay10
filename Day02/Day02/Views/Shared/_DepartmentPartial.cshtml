@@ -1,0 +1,12 @@
+﻿@model DepartmentDetailsViewModel
+<div class="form-group mb-3">
+    <label asp-for="Name" class="form-label"></label>
+    <input asp-for="Name" class="form-control" placeholder="Enter department name" />
+    <span asp-validation-for="Name" class="text-danger"></span>
+</div>
+
+<div class="form-group mb-3">
+    <label asp-for="MgrName" class="form-label"></label>
+    <input asp-for="MgrName" class="form-control" placeholder="Enter manager name" />
+    <span asp-validation-for="MgrName" class="text-danger"></span>
+</div>

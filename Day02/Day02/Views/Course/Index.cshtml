@@ -1,0 +1,36 @@
+﻿@model List<CourseDeptViewModel>
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Courses</h1>
+<a asp-action="Add" class="btn btn-success mb-3">Add Course</a>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Degree</th>
+            <th>MinDegree</th>
+            <th>Department</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@c.Name</td>
+                <td>@c.Degree</td>
+                <td>@c.MinDegree</td>
+                <td>@c.DepartmentName</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@c.Id" class="btn btn-info">Details</a>
+                    <a asp-action="Edit" asp-route-id="@c.Id" class="btn btn-warning">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@c.Id" class="btn btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+

@@ -1,0 +1,19 @@
+﻿
+@* @model DepartmentDetailsViewModel
+@{
+    ViewData["Title"] = "DepartmentSummary";
+}
+
+<h1>DepartmentSummary</h1>
+
+<h2>@Model.DepartmentName</h2>
+<p>Department State: <strong>@Model.DepartmentState</strong></p>
+
+<label>Students (Age > 25):</label>
+<select class="form-control">
+    @foreach (var student in Model.StudentsNames)
+    {
+        <option>@student</option>
+    }
+</select> *@
+

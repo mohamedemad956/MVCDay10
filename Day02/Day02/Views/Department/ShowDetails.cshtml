@@ -1,0 +1,19 @@
+﻿
+@{
+    ViewData["Title"] = "ShowDetails";
+}
+
+<h1>ShowDetails</h1>
+@model Department
+
+<h2>@Model.Name - Details</h2>
+<p>Manager: @Model.MgrName</p>
+
+<h3>Students</h3>
+<ul>
+    @foreach (var s in Model.Students)
+    {
+        <li>@s.Name (@s.Age)</li>
+    }
+</ul>
+

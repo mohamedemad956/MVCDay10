@@ -1,0 +1,17 @@
+﻿@model List<Department>
+@{
+    ViewData["Title"] = "ShowAll";
+}
+
+<h1>ShowAll</h1>
+<h2>Department</h2>
+
+<ul>
+@foreach (var item in Model)
+{
+    <li>
+        @item.Name -
+        <a asp-controller="Department" asp-action="ShowDetails" asp-route-id="@item.Id">Details</a>
+    </li>
+}
+</ul>
